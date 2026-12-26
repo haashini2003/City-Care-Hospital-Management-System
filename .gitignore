@@ -1,0 +1,11 @@
+db.php
+email_config.php
+payhere_config.php
+google_sheets_config.php
+
+.env
+.env.*
+*.log
+
+/vendor/
+test.php
